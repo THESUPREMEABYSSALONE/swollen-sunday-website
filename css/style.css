@@ -4,17 +4,13 @@
    Everything is written in plain CSS:
    colours, fonts, spacing, Flexbox, Grid, hover effects,
    a few simple animations and two media queries.
-
-   The file is written "mobile first". That means the simple
-   phone styles come first and the @media blocks at the bottom
-   add the bigger layouts for tablets and desktops.
    ============================================================ */
 
 
 /* ============================================================
    1. COLOUR AND FONT VARIABLES
    These are stored in :root so the whole site can be re-coloured
-   by changing just five lines. Send the course rep's colours here.
+   by changing just five lines.
    ============================================================ */
 :root {
   --primary: #0b1e3d;      /* deep navy — main brand colour */
